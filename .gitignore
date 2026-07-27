@@ -6,7 +6,6 @@ __pycache__/
 pylibs/
 
 # 数据文件（体积大，不入库）
-*.csv
 *.zip
 *.xlsx
 *.xls
@@ -23,8 +22,6 @@ cleaned_data/
 cleaned_data 2/
 cleaned_data 3/
 analysis_results/
-test_clean_output/
-deep_analysis/
 
 # 临时和校验脚本（只保留4个核心脚本）
 check_*.py
