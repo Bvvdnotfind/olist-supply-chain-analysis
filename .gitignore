@@ -5,7 +5,8 @@ __pycache__/
 *.pyd
 pylibs/
 
-# 数据文件（体积大，不入库）
+# 数据文件（体积大，不入库，需自行准备）
+*.csv
 *.zip
 *.xlsx
 *.xls
@@ -14,6 +15,8 @@ pylibs/
 *.pptx
 *.pdf
 *.md
+!README.md
+!*/README.md
 *.txt
 *.xml
 

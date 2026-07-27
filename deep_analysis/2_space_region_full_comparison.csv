@@ -1,6 +1,0 @@
-﻿customer_region,order_count,order_share,avg_order_value,avg_delivery_days,median_delivery_days,on_time_rate,avg_review_score,approval_hours,carrier_days,last_mile_days
-Southeast,68266,68.65,151.48,10.75,8.71,89.74,4.11,9.87,2.81,7.54
-South,14148,14.23,164.34,14.03,12.12,90.75,4.14,11.4,2.78,10.79
-Northeast,9394,9.45,202.09,20.01,17.32,82.48,3.9,11.64,2.88,16.64
-Central-West,5782,5.81,178.1,15.02,13.28,89.52,4.07,11.72,2.7,11.85
-North,1851,1.86,224.0,22.59,20.16,87.52,3.96,12.86,2.84,19.25
