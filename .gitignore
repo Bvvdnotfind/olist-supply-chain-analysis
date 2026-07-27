@@ -5,39 +5,12 @@ __pycache__/
 *.pyd
 pylibs/
 
-# ===== 大体积CSV单独忽略，小CSV正常上传 =====
-
-# 原始数据大文件
-geolocation_dataset.csv
-orders_dataset.csv
-order_items_dataset.csv
-order_reviews_dataset.csv
-customers_dataset.csv
-order_payments_dataset.csv
-products_dataset.csv
-
-# 清洗输出大文件（明细类）
-test_clean_output/master_analysis.csv
-test_clean_output/order_items_detail.csv
-test_clean_output/all_outliers_classified.csv
-test_clean_output/weight_outliers.csv
-test_clean_output/freight_outliers.csv
-test_clean_output/price_outliers.csv
-test_clean_output/geolocation_agg.csv
-
 # 压缩包和Excel
 *.zip
 *.xlsx
 *.xls
 
-# ===== PPT：只保留最终美化版 =====
-巴西电商供应链分析项目最终汇报.pptx
-巴西电商供应链分析项目最终汇报_完整版.pptx
-巴西电商供应链分析项目最终汇报_数据版.pptx
-巴西电商供应链分析项目最终汇报_精简版.pptx
-巴西电商供应链数据分析报告_全新版.pptx
-
-# 历史版本目录
+# 历史版本和临时目录（不入库）
 cleaned_data/
 cleaned_data 2/
 cleaned_data 3/
