@@ -5,12 +5,15 @@
 ## 项目结构
 
 ```
-├── data_cleaning_test.py        # 脚本1：数据清洗与特征工程
-├── deep_eda_analysis.py         # 脚本2：6大类深度多维分析
-├── demand_forecast_model.py     # 脚本3：ARMA+随机森林双模型需求预测
-├── create_ppt_beautify_v2.py    # 脚本4：美化版PPT自动生成
-├── test_clean_output/           # 清洗输出目录（运行脚本1生成）
-├── deep_analysis/               # 分析输出目录（运行脚本2生成）
+├── data_cleaning_test.py                 # 脚本1：数据清洗与特征工程
+├── deep_eda_analysis.py                  # 脚本2：6大类深度多维分析
+├── demand_forecast_model.py              # 脚本3：ARMA+随机森林双模型需求预测
+├── create_ppt_beautify_v2.py             # 脚本4：美化版PPT自动生成
+├── 巴西电商供应链数据分析报告_美化版.pptx   # 最终汇报PPT（16页）
+├── test_clean_output/                    # 清洗输出汇总（运行脚本1生成）
+├── deep_analysis/                        # 多维分析结果（运行脚本2生成）
+├── model_results/                        # 需求预测模型结果（运行脚本3生成）
+├── supplementary/                        # 辅助参考文件（数据来源标注、文件清单等）
 └── .gitignore
 ```
 
