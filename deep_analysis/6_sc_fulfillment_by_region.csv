@@ -1,0 +1,6 @@
+﻿customer_region,avg_approval_hours,avg_carrier_days,avg_last_mile_days,total_delivery_days,approval_pct,carrier_pct,last_mile_pct
+Central-West,11.61,2.68,11.85,15.02,3.22,17.84,78.94
+North,12.5,2.83,19.25,22.59,2.3,12.51,85.18
+Northeast,11.59,2.88,16.64,20.01,2.41,14.39,83.2
+South,11.28,2.77,10.79,14.03,3.35,19.76,76.89
+Southeast,9.71,2.8,7.54,10.75,3.76,26.07,70.16
