@@ -11,8 +11,12 @@ import sys
 sys.path.insert(0, './pylibs')
 import pandas as pd
 import numpy as np
+import os
 import warnings
 warnings.filterwarnings('ignore')
+
+# 切换到项目根目录（脚本位于代码/子目录）
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from sklearn.model_selection import GridSearchCV
 from sklearn.metrics import mean_absolute_error, mean_squared_error

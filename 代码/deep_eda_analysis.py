@@ -4,6 +4,9 @@ import pandas as pd
 import numpy as np
 import os
 
+# 切换到项目根目录（脚本位于代码/子目录）
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 OUTPUT_DIR = './deep_analysis/'
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

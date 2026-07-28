@@ -1,5 +1,10 @@
 import sys
 sys.path.insert(0, './pylibs')
+import os
+
+# 切换到项目根目录（脚本位于代码/子目录）
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from pptx import Presentation
 from pptx.util import Inches, Pt, Emu
 from pptx.dml.color import RGBColor
